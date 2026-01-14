@@ -1,0 +1,12 @@
+# Robots.txt for Iglesia Cristiana Website
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /*.json$
+
+# Sitemap
+Sitemap: https://iglesia-cristiana.manus.space/sitemap.xml
+
+# Crawl delay (optional, in seconds)
+Crawl-delay: 1
